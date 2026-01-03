@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello, you..</title>
+    <style>
+        button{
+            border-radius: 55px;
+        }
+        body{
+            background-color: black;
+            color: white;
+        }
+        input{
+            margin: 15%; 
+        }
+        #message {
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <input type="text" id="userName" placeholder="Your name">
+    <button onclick="userName()">Submit</button>
+    <p id="message"></p>
+
+    <script>
+        function userName(){
+            let userName = String(document.getElementById("userName").value)
+          let  message = document.getElementById("message");
+if(!userName){
+    message.textContent = "Please input a name!"
+}
+
+          message.textContent = "Hello , " + userName;
+            
+        }
+    </script>
+</body>
+</html>
